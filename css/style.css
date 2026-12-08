@@ -47,8 +47,8 @@ img {
 
 .navbar {
     width: 100%;
-    min-height: 95px;
-    padding: 10px 5%;
+    min-height: 75px;
+    padding: 8px 5%;
 
     display: flex;
     align-items: center;
@@ -63,7 +63,7 @@ img {
 }
 
 .logo img {
-    width: 180px;
+    width: 145px;
     height: auto;
     display: block;
 }
@@ -72,12 +72,15 @@ img {
     display: flex;
     gap: 35px;
     list-style: none;
+    align-items: center;
 }
 
 .nav-links a {
-    font-size: 14px;
-    font-weight: 600;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
     color: #222;
+    letter-spacing: 0.5px;
 }
 
 .nav-links a:hover {
@@ -215,7 +218,7 @@ img {
     transform: translateY(-3px);
 }
 main {
-    padding-top: 95px;
+    padding-top:75px;
 }
 
 /* =========================
@@ -494,13 +497,13 @@ main {
 @media (max-width: 900px) {
 
     .navbar {
-        min-height: 80px;
-        padding: 10px 5%;
-    }
+    min-height: 65px;
+    padding: 8px 5%;
+}
 
-    .logo img {
-        width: 140px;
-    }
+.logo img {
+    width: 120px;
+}
 
     .nav-links {
         display: none;
